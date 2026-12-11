@@ -606,6 +606,12 @@ print("%24.14e" % z)
 
 +++
 
+:::{prf:remark}
+In your code, always watch out for expressions of the form $0/0$ or $\infty / \infty$, which may have finite values.
+:::
+
++++
+
 :::{prf:example} Round-off error
 
 Consider computing
